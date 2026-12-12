@@ -1,0 +1,8 @@
+*.exe
+[Oo]ut/
+[Bb]uild
+[Bb]in/
+[Oo]utput/
+[Tt]emp/
+*.tmp
+__pycache__
